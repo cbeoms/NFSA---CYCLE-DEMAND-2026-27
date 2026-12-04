@@ -1,11 +1,11 @@
 
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#ffffff">
-  <title>NFSA – साइकिल मांग 2026–27</title>
+  <title>App Under Development</title>
 
   <style>
     * {
@@ -14,27 +14,126 @@
       box-sizing: border-box;
     }
 
-    html, body {
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-      background: #fff;
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fc;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      color: #202124;
     }
 
-    iframe {
+    .container {
       width: 100%;
-      height: 100%;
-      border: 0;
-      display: block;
+      max-width: 420px;
+      background: #ffffff;
+      padding: 45px 25px;
+      border-radius: 24px;
+      text-align: center;
+      box-shadow: 0 8px 35px rgba(0,0,0,0.05);
+    }
+
+    .icon {
+      width: 105px;
+      height: 105px;
+      margin: 0 auto 28px;
+      background: #f0ebff;
+      border-radius: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 52px;
+      animation: float 2.5s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-9px); }
+    }
+
+    h1 {
+      font-size: 25px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .description {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #70757a;
+      margin-bottom: 28px;
+    }
+
+    .time-box {
+      background: #f6f3ff;
+      border: 1px solid #e8e0ff;
+      padding: 18px;
+      border-radius: 16px;
+      margin-bottom: 25px;
+    }
+
+    .time-label {
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .time {
+      font-size: 25px;
+      font-weight: 700;
+      color: #7045d6;
+    }
+
+    .date {
+      font-size: 13px;
+      color: #777;
+      margin-top: 5px;
+    }
+
+    .footer {
+      font-size: 12px;
+      color: #aaa;
+      margin-top: 12px;
     }
   </style>
 </head>
 
 <body>
-  <iframe
-    src="https://script.google.com/a/~/macros/s/AKfycbwXR-dvCP4dWMJ5UCPXr-IsISEcClL5-P73J8WCWoPSg9EB12kSmuNL3A18ZVFvL3jh/exec"
-    allow="camera; microphone; geolocation"
-    allowfullscreen>
-  </iframe>
+
+  <div class="container">
+
+    <div class="icon">🛠️</div>
+
+    <h1>We're Making Things Better!</h1>
+
+    <p class="description">
+      This app is currently under development.
+      We're working on improvements to provide you
+      with a better experience.
+      <br><br>
+      Please come back after some time or reopen
+      this app tomorrow morning.
+    </p>
+
+    <div class="time-box">
+      <div class="time-label">We'll be back at</div>
+      <div class="time">6:00 AM</div>
+      <div class="date">Tomorrow Morning</div>
+    </div>
+
+    <p class="description">
+      Thank you for your patience and understanding!
+    </p>
+
+    <div class="footer">
+      We appreciate your support ❤️
+    </div>
+
+  </div>
+
 </body>
 </html>
